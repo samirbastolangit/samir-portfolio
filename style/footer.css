@@ -1,0 +1,31 @@
+/* for footer  */
+div.footer{
+    padding: 40px;
+    background-color:  #FFF6EC;
+}
+div.footer-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+div.footer > h5{
+    color: green;
+    margin: 10px 0px ;
+    text-shadow: 2px 2px 1.5px wheat;
+}
+div.learning-one,
+div.learning-two,
+div.learning-three{
+    width: 300px;
+    border-right: 5px solid blue;
+    padding: 10px 50px;
+}
+div.learning-three{
+    border: none;
+}
+div.footer-box p{
+    margin-top: 20px;
+    font-size: 1.2rem;
+    font-weight: 500pt;
+
+}
