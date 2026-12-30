@@ -3,76 +3,200 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portal page</title>
-    <link rel="stylesheet" href="./style/headers.css">
-    <link rel="stylesheet" href="./style/main.css">
-    <link rel="stylesheet" href="./style/footer.css">
-
-    <!-- for external font  -->
-     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <meta name="theme-color" content="#0b0c14">
+    <meta name="description" content="The portfolio of Samir Bastola, a full-stack developer.">
+    <title>Samir Bastola | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-    <div class="container">
+    <header class="site-header">
+        <nav class="navigation" aria-label="Main navigation">
+            <ul class="nav-links" id="primary-menu">
+                <li><a class="nav-link is-active" href="#home" aria-current="page">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#skills">Skills</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-socials" aria-label="Social profiles">
+                <a href="https://www.linkedin.com/in/bsmr26/" aria-label="LinkedIn"><img src="image/linkedin-icon.png" alt=""></a>
+                <a href="https://github.com/samirbastolangit" aria-label="GitHub"><img src="image/github-icon.png" alt=""></a>
+            </div>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-menu">
+                <span></span><span></span>
+            </button>
+        </nav>
+    </header>
 
-        <div class="headers">
-            <nav>
-                <div class="name">
-                    Learner
-                </div>
-                <div class="menu">
-                    <ul>
-                        <li>Home</li>
-                        <li>About</li>
-                        <li>Services</li>
-                        <li>Portfolio</li>
-                        <li>News</li>
-                        <li>Contact</li>
-                    </ul>
-                </div>
-            </nav>
-        </div>
-        <div class="main">
-            <div class="text-box">
-                <h5>MY NAME IS SAMIR BASTOLA</H5>
-                <H2>I am a full stack developer from chitwan</H2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus, suscipit Lorem ipsum, dolor sit amet consectetur Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis sunt eos nesciunt deserunt molestiae ut suscipit! adipisicing elit. Quia, ad.</p>
-                <button>contact me</button>
+    <main>
+        <section class="hero page-section" id="home" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">Samir Bastola</h1>
+                <p class="hero-role"><span class="typed-role">Full-Stack Web Developer</span></p>
+                <p class="hero-description">I turn ideas into thoughtful digital experiences — building for the web, from the first line of code to the final application.</p>
+                
             </div>
+            <a href="#about" class="scroll-cue" aria-label="Scroll to about section"><span></span> SCROLL TO EXPLORE</a>
+        </section>
 
-            <div class="dp-img-box">
-                <p class="floatingcmt">👋Have a good day</p>
-                <img class="dp-img" src="./images/dp-img.png" alt="" height="450" width="450">
+        <section class="about page-section" id="about" aria-labelledby="about-title">
+            <div class="section-heading about-heading">
+                <p class="eyebrow"><span>01</span> A LITTLE ABOUT ME</p>
+                <h2 id="about-title">About <span class="accent-text">me.</span></h2>
+                <p class="about-intro">I am a web developer with frontend and full-stack web development knowledge. Continuously working on skill development and projects. Passionate to learn, collaborate, grow together...</p>
             </div>
-        </div>
-        <div class="footer">
-            <h5>MY LEARNINGS</h5>
-            <div class="footer-box">
-
-                <div class="learning-one">
-                    <img src="./images/PHP-Logo-PNG-Image.png" width="200px" height="200px" alt="php logo">
-                    <p>
-                        <i>I can write backend using php for your sites</i>
-                    </p>
+            <div class="about-details reveal">
+                <div class="about-image-wrap">
+                    <img src="image/profile-image.png" alt="Samir Bastola" loading="lazy">
                 </div>
-                <div class="learning-two">
-                <img src="./images/mysql.png" width="200px" height="200px" alt="my sql logo">
-                    <p>
-                        <i>
-                            I have well-knowledge of mysql
-                        </i>
-                    </p>
+                <div class="about-copy">
+                    <h3>Curious by nature.<br><span class="accent-text">Developer by choice.</span></h3>
+                    <p class="eyebrow">MY JOURNEY</p>
+                    <p>Born in Nepal. Choosen computer background degree. I learnt frontend technologies — HTML, CSS, and JavaScript — then moved on to React. Later, I explored backend technologies with JavaScript, including Node.js and Express.js. Today as freelancer, I wanted to work on my client project.</p>
+                </div>
             </div>
-            <div class="learning-three">
-                <img src="./images/tailwind.png" width="200px" height="200px" alt="tailwind logo">
-                    <p>
-                        <i>I will be using tailwind- modern css framework</i>
-                    </p>
+        </section>
+
+        <section class="skills page-section" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading skills-heading">
+                <p class="eyebrow"><span>02</span> MY TOOLKIT</p>
+                <h2 id="skills-title">Featured <span class="accent-text">Skills</span></h2>
+                <p class="section-description">The technologies, tools, and ways of working I’m building experience with.</p>
             </div>
+            <div class="skill-grid">
+                <article class="skill-card reveal">
+                    <span class="skill-number">01</span><span class="skill-symbol" aria-hidden="true">Aa</span>
+                    <h3>Communication</h3><p>Can communicate in</p>
+                    <ul class="skill-tags"><li>English</li><li>Hindi</li><li>Nepali</li></ul>
+                </article>
+                <article class="skill-card reveal">
+                    <span class="skill-number">02</span><span class="skill-symbol" aria-hidden="true">↔</span>
+                    <h3>Working style</h3><p>Comfortable working</p>
+                    <ul class="skill-tags"><li>With peers</li><li>Solo</li></ul>
+                </article>
+                <article class="skill-card reveal">
+                    <span class="skill-number">03</span><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span>
+                    <h3>Frontend</h3><p>Building for the web with</p>
+                    <ul class="skill-tags"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>React</li></ul>
+                </article>
+                <article class="skill-card reveal">
+                    <span class="skill-number">04</span><span class="skill-symbol" aria-hidden="true">{ }</span>
+                    <h3>Backend</h3><p>JavaScript server-side tools</p>
+                    <ul class="skill-tags"><li>Node.js</li><li>Express.js</li></ul>
+                </article>
+                <article class="skill-card reveal">
+                    <span class="skill-number">05</span><span class="skill-symbol" aria-hidden="true">▦</span>
+                    <h3>Databases</h3><p>Database tools and platforms</p>
+                    <ul class="skill-tags"><li>MySQL</li><li>MongoDB</li></ul>
+                </article>
+                <article class="skill-card reveal">
+                    <span class="skill-number">06</span><span class="skill-symbol" aria-hidden="true">✳</span>
+                    <h3>Software &amp; tools</h3><p>Tools I am familiar with</p>
+                    <ul class="skill-tags"><li>GitHub</li><li>Vercel</li><li>Render</li><li>Canva</li><li>Figma</li></ul>
+                </article>
             </div>
-        </div>
-    </div>
+        </section>
+
+        <section class="projects page-section" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading projects-heading">
+                <p class="eyebrow"><span>03</span> SELECTED WORK</p>
+                <h2 id="projects-title">Featured <span class="accent-text">Projects</span></h2>
+                <p class="section-description">Some of my projects in brief-</p>
+            </div>
+            <div class="project-list">
+                <article class="project-card reveal">
+                    <div class="project-content">
+                        <span class="project-number">01 / 04</span>
+                        <h3>Quiz Project</h3>
+                        <p class="project-technologies">HTML <span>·</span> CSS <span>·</span> JS</p>
+                        <p class="project-description">Quiz game for your mind. With features of category, score, timer....</p>
+                        <p class="project-link-placeholder"><a href="https://samirbastolangit.github.io/quiz-game/" target="_blank"><span aria-hidden="true">Explore Now ↗</span>
+                        </a></p>
+                            
+                    </div>
+                    <div class="project-media">
+                        <img class="project-screenshot" src="image/quiz.png" alt="Quiz Project screenshot" loading="lazy">
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-content">
+                        <span class="project-number">02 / 04</span>
+                        <h3>Hotel Sample Menu Landing</h3>
+                        <p class="project-technologies">HTML TAILWIND</p>
+                        <p class="project-description">Simple logic less landing page of a hotel. Directly highlighting its menu...
+
+</p>
+                        <p class="project-link-placeholder"><a href="https://samirbastolangit.github.io/sajha-hotel-tailwind/"><span aria-hidden="true">Explore Now↗</span></a></p>
+                    </div>
+                    <div class="project-media">
+                        <img class="project-screenshot" src="image/hotel.png" alt="Project Two screenshot" loading="lazy">
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-content">
+                        <span class="project-number">03 / 04</span>
+                        <h3>Online Study Portal</h3>
+                        <p class="project-technologies">MERN Stack</p>
+                        <p class="project-description">This is full-stack project where the admin can create the courses so that client can have a look and contact them if they like to join...</p>
+                        <p class="project-link-placeholder"><a href="https://onlinestudyportal-mern-tailwind.vercel.app/"><span aria-hidden="true">Explore Now ↗</span>
+                        </a></p>
+                    </div>
+                    <div class="project-media">
+                       <img class="project-screenshot" src="image/mern-onlinetutor.png" alt="Project Three screenshot" loading="lazy">
+                    </div>
+                </article>
+                <article class="project-card reveal">
+                    <div class="project-content">
+                        <span class="project-number">04 / 04</span>
+                        <h3>Typing Speed Test</h3>
+                        <p class="project-technologies">HTML CSS JS</p>
+                        <p class="project-description"> This is simple typing speed test app that allow you to type and see wpm, accuracy;allow choosing modes and difficulty level and so on..</p>
+                        <p class="project-link-placeholder"><a href="https://samirbastolangit.github.io/typing-speed-test/"><span aria-hidden="true">Explore Now ↗</span></a></p>
+                    </div>
+                    <div class="project-media">
+                        <img class="project-screenshot" src="image/typing-tutor.png" alt="Project Four screenshot" loading="lazy">
+                    </div>
+                </article>
+               
+            </div>
+        </section>
+
+        <section class="contact page-section" id="contact" aria-labelledby="contact-title">
+            <div class="section-heading contact-heading">
+                <p class="eyebrow"><span>04</span> LET'S CONNECT</p>
+                <h2 id="contact-title">Contact <span class="accent-text">Me</span></h2>
+                <p class="section-description">Have a project in mind or want to say hello? Send me a message and I’ll get back to you.</p>
+            </div>
+            <form class="contact-form reveal" id="contact-form">
+                <div class="contact-field">
+                    <label for="fname">Name*</label>
+                    <input type="text" name="name" id="fname" autocomplete="name" placeholder="Your name" maxlength="100" required>
+                </div>
+                <div class="contact-field">
+                    <label for="femail">Email*</label>
+                    <input type="email" name="email" id="femail" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+                </div>
+                <div class="contact-field contact-field-full">
+                    <label for="fsubject">Subject*</label>
+                    <input type="text" name="subject" id="fsubject" placeholder="What’s this about?" maxlength="150" required>
+                </div>
+                <div class="contact-field contact-field-full">
+                    <label for="fmessage">Message*</label>
+                    <textarea name="message" id="fmessage" rows="6" placeholder="Tell me a little about it..." maxlength="5000" required></textarea>
+                </div>
+                <div class="contact-form-footer contact-field-full">
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    <button class="button button-primary contact-submit" type="submit" id="submit-btn">Send Message <span aria-hidden="true">↗</span></button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">S</span><span>samir<span class="brand-period">.</span></span></a><p>Designed with intention. Built with care.</p><span>© <span id="year"></span> Samir Bastola</span></footer>
 </body>
 </html>
